@@ -36,7 +36,7 @@
 
 ### 图形版（推荐给不想碰命令行的）
 
-1. 右键 `Win11禁用更新.exe` → 以管理员身份运行（必须，否则写不进 HKLM 和 SCM）；
+1. 到 [Releases](https://github.com/balababa1/Win11sleeping-fish/releases/latest) 下载 `Win11sleeping-fish.exe`，右键 → 以管理员身份运行（必须，否则写不进 HKLM 和 SCM）；
 2. 界面会先自检，显示服务的当前状态；
 3. 点「禁用更新」，等提示弹出即完成；
 4. 想解封，用 `scripts\Restore-WindowsUpdate.ps1` 回退。
@@ -81,7 +81,7 @@
 ## 文件说明
 
 ```
-Win11禁用更新.exe            图形版，单文件绿色运行
+Win11sleeping-fish.exe     图形版，单文件绿色运行（从 Releases 下载，不入库）
 scripts/Block-WindowsUpdate.ps1     禁用脚本（四层阻断，含备份）
 scripts/Restore-WindowsUpdate.ps1   回退脚本
 docs/img/main.png            主界面截图
