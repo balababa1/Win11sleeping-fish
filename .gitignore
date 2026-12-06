@@ -1,0 +1,4 @@
+﻿# 二进制产物走 Release，不入库
+*.exe
+*.zip
+WU-Block-Backup*/
